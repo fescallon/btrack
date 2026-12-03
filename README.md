@@ -18,7 +18,7 @@ btrack title url
 
 ## Output
 
-The script outputs all files to `${HOME}/Music2/Backing Tracks/title`. For brevity, let `ROOT` be this path.
+The script outputs all files to `${HOME}/Music2/Backing Tracks/title` (referred to as `ROOT` from now on). 
 
 The following operations are performed:
 
