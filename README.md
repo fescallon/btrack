@@ -54,7 +54,7 @@ For vocals, `audio-separator` with model `model_bs_roformer_ep_317_sdr_12.9755.c
 
 For bass, fine-tuned Demucs v4 (`htdemucs_ft`) is used through the `demucs` Python package.
 
-For keyboards, `audio-separator` with model `S-Roformer-SW.ckpt` is used.
+For keyboards, `audio-separator` with model `BS-Roformer-SW.ckpt` is used.
 
 ### Notes on keyboard separation
 
