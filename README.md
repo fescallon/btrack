@@ -36,6 +36,18 @@ The following operations are performed:
 
     The backing tracks are stored as `title (No <Instrument 1> + <Instrument 2>)`, and `title (No Vocals + Bass + Keyboards)` for the track with all three instruments removed.
 
+If the script is interrupted (e.g. through `Ctrl-C`), it can be resumed by running it again with the same arguments. `yt-dlp` will skip re-downloading the source file if it is present in `ROOT`, and the script will process only the remaining backing tracks. 
+
+The backing tracks are created in the following sequence:
+
+1. Bass
+2. Keyboards
+3. Vocals
+4. Vocals + Keyboards
+5. Vocals + Bass
+6. Bass + Keyboards
+7. Vocals + Bass + Keyboards
+
 ## Models used
 
 For vocals, `audio-separator` with model `model_bs_roformer_ep_317_sdr_12.9755.ckpt` is used.
