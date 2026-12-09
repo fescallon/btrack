@@ -4,6 +4,11 @@
 
 btrack is a macOS zsh script that downloads an audio file using [yt-dlp](https://github.com/yt-dlp/yt-dlp) and performs stem separation using [audio-separator](https://github.com/nomadkaraoke/python-audio-separator) as well as [demucs](https://pypi.org/project/demucs/) to save backing tracks and instrument stems for vocals, bass, keyboards, and combinations of these three instruments.
 
+## Status
+
+This zsh version works but is no longer being extended. Development continues
+in a Python rewrite (see Planned).
+
 ## Usage
 
 ```zsh
@@ -69,3 +74,28 @@ Additionally, since stem separators usually focus on vocals, bass, and drums, I 
 - [demucs](https://pypi.org/project/demucs/)
 - [audio-separator](https://pypi.org/project/audio-separator/)
 - [ffmpeg](https://ffmpeg.org/)
+
+## Limitations
+
+- The output directory is currently fixed to `~/Music2/Backing Tracks`
+- Stems are fixed to vocals, bass and keyboards, and their combinations
+- Resuming only counts existing outputs; a partial or deleted file can break it
+- Interrupting with Ctrl-C does not clean up intermediate files. Leftovers from the interrupted step stay in the temporary work folder
+- Apple Silicon only (uses GPU acceleration via MPS)
+
+## Planned
+
+- Rewrite in Python, installable as a package (`pip install`)
+- Configurable output directory (`BTRACK_OUT`)
+- Local file input as an alternative to a URL
+- Selectable stems
+- Robust resume and Ctrl-C cleanup
+- CPU and CUDA support in addition to MPS
+
+## Disclaimer
+
+btrack is intended for personal practice with audio you have the right to use.
+You are responsible for complying with copyright law and the terms of service
+of any site you download from. The author is not affiliated with yt-dlp,
+audio-separator or Demucs.
+
