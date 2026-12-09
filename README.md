@@ -6,8 +6,9 @@ btrack is a macOS zsh script that downloads an audio file using [yt-dlp](https:/
 
 ## Status
 
-This zsh version works but is no longer being extended. Development continues
-in a Python rewrite (see Planned).
+This zsh version works but is no longer being extended. It is preserved as
+[`v0.1.0-zsh`](https://github.com/fescallon/btrack/releases/tag/v0.1.0-zsh).
+Development continues in a Python rewrite (see [Planned](#planned)).
 
 ## Usage
 
@@ -17,7 +18,7 @@ btrack title url
 
 ### Arguments
 
-`title`: Title for the downloaded file.
+`title`: Title for the downloaded file
 
 `url`: File URL
 
